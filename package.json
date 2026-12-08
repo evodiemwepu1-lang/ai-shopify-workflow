@@ -1,0 +1,14 @@
+{
+  "name": "ai-shopify-workflow",
+  "private": true,
+  "description": "A reusable kit for AI-assisted Shopify section work: Claude skills, review templates, a work log, and a days-in-status report.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "days-in-status": "node scripts/days-in-status/cli.js",
+    "weekly-wrap-up": "node scripts/weekly-wrap-up/cli.js"
+  }
+}

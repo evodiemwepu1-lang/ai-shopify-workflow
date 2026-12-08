@@ -1,0 +1,9 @@
+{
+  "https://github.com/OWNER/THEME-REPO/pull/100": { "state": "closed", "merged": true },
+  "https://github.com/OWNER/THEME-REPO/pull/201": { "state": "open", "merged": false },
+  "https://github.com/OWNER/THEME-REPO/pull/300": { "state": "open", "merged": false },
+  "https://github.com/OWNER/THEME-REPO/pull/301": { "state": "closed", "merged": true },
+  "https://github.com/OWNER/THEME-REPO/pull/400": { "state": "open", "merged": false },
+  "https://github.com/OWNER/THEME-REPO/pull/402": { "state": "closed", "merged": false },
+  "https://github.com/OWNER/THEME-REPO/pull/403": { "state": "closed", "merged": true }
+}

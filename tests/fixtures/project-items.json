@@ -1,0 +1,53 @@
+{
+  "project": {
+    "title": "Example board",
+    "url": "https://github.com/users/OWNER/projects/1"
+  },
+  "items": [
+    {
+      "id": "PVTI_example_review",
+      "number": 201,
+      "title": "TICKET-201 Example collection banner",
+      "url": "https://github.com/OWNER/THEME-REPO/issues/201",
+      "status": "In review",
+      "statusUpdatedAt": "2026-12-01T12:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": "PVTI_example_done",
+      "number": 100,
+      "title": "TICKET-100 Example announcement bar",
+      "url": "https://github.com/OWNER/THEME-REPO/issues/100",
+      "status": "Done",
+      "statusUpdatedAt": "2026-11-01T12:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": "PVTI_example_progress",
+      "number": 202,
+      "title": "TICKET-202 Example footer note",
+      "url": "https://github.com/OWNER/THEME-REPO/issues/202",
+      "status": "In progress",
+      "statusUpdatedAt": "2026-12-08T06:00:00.000Z",
+      "archived": false
+    },
+    {
+      "id": "PVTI_example_missing",
+      "number": 203,
+      "title": "TICKET-203 Example missing status",
+      "url": "https://github.com/OWNER/THEME-REPO/issues/203",
+      "status": "",
+      "statusUpdatedAt": "",
+      "archived": false
+    },
+    {
+      "id": "PVTI_example_archived",
+      "number": 204,
+      "title": "TICKET-204 Example archived item",
+      "url": "https://github.com/OWNER/THEME-REPO/issues/204",
+      "status": "In review",
+      "statusUpdatedAt": "2026-01-01T00:00:00.000Z",
+      "archived": true
+    }
+  ]
+}

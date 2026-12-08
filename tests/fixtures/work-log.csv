@@ -1,0 +1,11 @@
+date,ticket,title,status,pull_request,test_theme_url,live_url,live_marker,notes
+2026-01-15,TICKET-100,Example announcement bar,Done,https://github.com/OWNER/THEME-REPO/pull/100,https://example.myshopify.com/?preview_theme_id=000,https://example.myshopify.com/pages/example,example-announcement,EXAMPLE DATA clean row
+2026-02-01,TICKET-201,Example collection banner,In review,https://github.com/OWNER/THEME-REPO/pull/201,,,,EXAMPLE DATA open review
+2026-02-02,TICKET-300,Example broken live row,Done,https://github.com/OWNER/THEME-REPO/pull/300,,https://example.myshopify.com/pages/missing,,EXAMPLE DATA should mismatch
+2026-02-03,TICKET-301,Example stale in progress,In progress,https://github.com/OWNER/THEME-REPO/pull/301,,,,EXAMPLE DATA merged too early
+2026-02-04,,Example no ticket,In progress,,,,,EXAMPLE DATA missing ticket
+2026-02-05,TICKET-100,Example duplicate,Backlog,,,,,EXAMPLE DATA duplicate ticket
+2026-02-06,TICKET-400,Example test theme,On test theme,https://github.com/OWNER/THEME-REPO/pull/400,https://example.myshopify.com/?preview_theme_id=400,,,EXAMPLE DATA on test theme
+2026-02-07,TICKET-401,Example bad status,Shipping,,,,,EXAMPLE DATA unknown status
+2026-02-08,TICKET-402,Example closed pull request,In review,https://github.com/OWNER/THEME-REPO/pull/402,,,,EXAMPLE DATA closed unmerged
+2026-02-09,TICKET-403,Example marker missing,Done,https://github.com/OWNER/THEME-REPO/pull/403,,https://example.myshopify.com/pages/example,missing-marker,EXAMPLE DATA marker

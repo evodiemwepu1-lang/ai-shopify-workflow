@@ -1,0 +1,2 @@
+date,ticket,title,status,pull_request,test_theme_url,live_url,live_marker,notes
+2026-01-15,TICKET-100,Example announcement bar,Done,https://github.com/OWNER/THEME-REPO/pull/100,https://example.myshopify.com/?preview_theme_id=000,https://example.myshopify.com/pages/example,example-announcement,EXAMPLE DATA - replace this row

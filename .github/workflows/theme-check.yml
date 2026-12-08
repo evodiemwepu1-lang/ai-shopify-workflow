@@ -1,0 +1,40 @@
+# Example pull request check for a git-connected Shopify theme.
+# This kit is not a theme. The Theme Check step is skipped when the checkout
+# has no theme, so the file is safe to keep here and to copy into a theme repo.
+# Do not also set `root` in `.theme-check.yml` when `theme_root` is set below.
+# The action already passes that folder as the theme path.
+
+name: Theme Check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  theme-check:
+    name: Theme Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Detect a Shopify theme
+        id: theme
+        run: |
+          if [ -f layout/theme.liquid ] || [ -f config/settings_schema.json ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "No Shopify theme in this checkout. Theme Check runs when this workflow is used in a theme repository."
+          fi
+
+      - name: Theme Check
+        if: steps.theme.outputs.present == 'true'
+        uses: shopify/theme-check-action@v2
+        with:
+          theme_root: "."
+          token: ${{ github.token }}
+          base: ${{ github.base_ref || github.ref_name }}

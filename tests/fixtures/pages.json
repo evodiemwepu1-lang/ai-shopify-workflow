@@ -1,0 +1,14 @@
+{
+  "https://example.myshopify.com/pages/example": {
+    "status": 200,
+    "body": "<section id=\"example-announcement\"></section>"
+  },
+  "https://example.myshopify.com/pages/missing": {
+    "status": 404,
+    "body": "missing"
+  },
+  "https://example.myshopify.com/?preview_theme_id=400": {
+    "status": 200,
+    "body": "<section id=\"example-test-theme\"></section>"
+  }
+}

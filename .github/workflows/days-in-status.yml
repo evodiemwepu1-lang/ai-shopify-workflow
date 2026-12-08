@@ -1,0 +1,42 @@
+# Hourly report of how long each project item has been in its current status.
+# Setup: docs/setup-github-action.md
+# The default GITHUB_TOKEN cannot read a user or organisation Project.
+# PROJECTS_READ_TOKEN is a personal access token stored as a repository secret.
+
+name: Days in status
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: days-in-status
+  cancel-in-progress: true
+
+jobs:
+  report:
+    name: Report days in status
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the kit
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Report days in status
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROJECTS_READ_TOKEN }}
+          PROJECT_NODE_ID: ${{ secrets.PROJECT_NODE_ID }}
+          GITHUB_GRAPHQL_URL: ${{ vars.GITHUB_GRAPHQL_URL || 'https://api.github.com/graphql' }}
+          STATUS_FIELD_NAME: ${{ vars.STATUS_FIELD_NAME || 'Status' }}
+          STUCK_AFTER_DAYS: ${{ vars.STUCK_AFTER_DAYS || '3' }}
+          IGNORE_STATUSES: ${{ vars.IGNORE_STATUSES || 'Done' }}
+          FAIL_WHEN_STUCK: ${{ vars.FAIL_WHEN_STUCK || 'false' }}
+        run: node scripts/days-in-status/cli.js
